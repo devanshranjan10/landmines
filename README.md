@@ -1,5 +1,7 @@
 # landmine
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-devanshranjan10-landmines-6419102c/badge.svg)](https://www.tensorblock.co/mcp/servers/github-devanshranjan10-landmines-6419102c)
+
 [![npm](https://img.shields.io/npm/v/landmines)](https://www.npmjs.com/package/landmines)
 [![ci](https://github.com/devanshranjan10/landmines/actions/workflows/ci.yml/badge.svg)](https://github.com/devanshranjan10/landmines/actions/workflows/ci.yml)
 [![license: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
